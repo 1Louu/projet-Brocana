@@ -1,5 +1,6 @@
 import "reflect-metadata";
 import { DataSource } from "typeorm";
+import { User } from "./entities/User"
 
 export const AppDataSource = new DataSource({
   type: "postgres",
@@ -10,5 +11,5 @@ export const AppDataSource = new DataSource({
   database: "ddd",
   synchronize: true,
   logging: true,
-  entities: [__dirname + "/**/*.entity.{ts,js}"],
+  entities: [User],
 });
