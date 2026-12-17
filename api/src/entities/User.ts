@@ -1,13 +1,13 @@
-//import { Entity, PrimaryGeneratedColumn, Column } from "typeorm"
-import {Entity} from "./Entity";
+import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
+@Entity()
+export class User {
+  @PrimaryGeneratedColumn()
+  id!: number;
 
-export class User extends Entity {
-    id!: number
+  @Column()
+  username!: string;
 
-    firstName!: string
-
-    lastName!: string
-
-    isActive!: boolean
+  @Column()
+  password!: string;
 }
